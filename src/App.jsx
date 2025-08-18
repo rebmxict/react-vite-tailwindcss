@@ -6,6 +6,7 @@ import Login from './pages/Login';
 import Signup from './pages/Signup';
 import PostList from './pages/PostList';
 import PostCreate from './pages/PostCreate';
+import PostDetail from './pages/PostDetail';
 
 function App() {
   return (
@@ -17,6 +18,7 @@ function App() {
           <Route path="/signup" element={<Signup />} />
           <Route path="/posts" element={<PostList />} />
           <Route path="/create-post" element={<PostCreate />} />
+          <Route path="/posts/:id" element={<PostDetail />} />
         </Route>
       </Routes>
     </Router>

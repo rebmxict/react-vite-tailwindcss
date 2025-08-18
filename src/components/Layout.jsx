@@ -25,6 +25,9 @@ function Layout() {
               </>
             ) : (
               <>
+                <Link to="/posts" className="hover:underline">
+                  Posts
+                </Link>
                 <Link to="/login" className="hover:underline">
                   Login
                 </Link>
